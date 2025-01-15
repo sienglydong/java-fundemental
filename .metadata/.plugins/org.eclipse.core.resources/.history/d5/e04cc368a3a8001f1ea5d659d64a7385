@@ -1,0 +1,83 @@
+package test;
+
+import java.util.Scanner;
+
+public class ControlStatementLab {
+
+	public static void main(String[] args) {
+		double defaultSalary = 350;
+		int defaultHours = 150;
+		double salary ;
+		double extraTime;
+		double extraTime1;
+		double bonusSalary;
+		boolean holidayHours = false;
+		double extraHoli;
+		Scanner scanner = new Scanner(System.in);
+		System.out.println("Please enter your Name:");
+		String employeeName = scanner.nextLine() ;
+		System.out.println("Holiday Hours:");
+		double holiHours = scanner.nextDouble();
+		if(holiHours>0) {
+			holidayHours = true;
+		}
+		System.out.println("Please enter your workHours:");
+		double workHours = scanner.nextDouble();
+		
+		if(workHours == defaultHours || holidayHours == true) {
+			
+			if(holidayHours) {
+				extraHoli = holiHours;
+				salary = defaultSalary + (extraHoli*7);
+			}else {
+				salary = defaultSalary ;
+			}
+			
+			 
+			
+		}else if(workHours>=151 && workHours <=170 || holidayHours == true) {
+			if(holidayHours) {
+				extraHoli = holiHours;
+				extraTime = workHours - defaultHours;
+				bonusSalary = (extraTime*3);
+				salary = defaultSalary + bonusSalary+(extraHoli*7);
+			}else {
+				extraTime = workHours - defaultHours;
+				 bonusSalary = (extraTime*3);
+				 salary = defaultSalary + bonusSalary;
+			}
+			
+			 
+			
+		}else if(workHours>170 || holidayHours == true) {
+			if(holidayHours) {
+				extraHoli = holiHours;
+				extraTime1 = workHours - defaultHours - 20;
+				bonusSalary = (20*3)+ (extraTime1*5);
+				salary = defaultSalary + bonusSalary + (extraHoli*7) ;
+
+			}else {
+				extraTime1 = workHours - defaultHours - 20;
+				 bonusSalary = (20*3)+ (extraTime1*5);
+				 salary = defaultSalary + bonusSalary;
+			}
+			 
+		}else if(workHours<defaultHours || holidayHours == true) {
+			if(holidayHours) {
+				extraHoli = holiHours;
+				double missedTime = defaultHours - workHours;
+				 salary = defaultSalary - (missedTime*5);
+
+			}else {
+				double missedTime = defaultHours - workHours;
+				 salary = defaultSalary - (missedTime*5);
+				
+			}
+			
+		}
+		
+		
+
+	}
+
+}

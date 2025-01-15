@@ -1,0 +1,23 @@
+package code.java.basic.polymorphism;
+
+public class PolymorphismDemo {
+
+	public static void main(String[] args) {
+		Shape[] shapes = new Shape[] {
+				new Circle(5.5),
+				new Circle(6),
+				new Rectangle(3,4),
+				new Rectangle(6,7),
+				new Triangle(3,4,5)
+				
+		};
+		
+		for(Shape shape : shapes ) {
+			
+			shape.display();
+			
+		}
+		
+	}
+
+}

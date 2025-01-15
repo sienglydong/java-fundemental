@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;code.java.basic.Addarraytoarray&apos; to &apos;AddAfter&apos;&#x0D;&#x0A;- Original project: &apos;JavaBasic&apos;&#x0D;&#x0A;- Original element: &apos;code.java.basic.Addarraytoarray&apos;&#x0D;&#x0A;- Renamed element: &apos;code.java.basic.AddAfter&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;Addarraytoarray&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;code.java.basic{Addarraytoarray.java[Addarraytoarray" matchStrategy="1" name="AddAfter" qualified="false" references="true" similarDeclarations="false" stamp="1709209163661" textual="false" version="1.0"/>
+</session>

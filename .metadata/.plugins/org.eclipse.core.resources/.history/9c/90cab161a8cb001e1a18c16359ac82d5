@@ -1,0 +1,8 @@
+package code.java.basic;
+
+public class DisplayEvenforloop {
+
+	public static void main(String[] args) {
+	}
+
+}

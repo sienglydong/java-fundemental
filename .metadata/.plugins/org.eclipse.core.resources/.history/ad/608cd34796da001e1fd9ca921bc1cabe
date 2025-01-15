@@ -1,0 +1,14 @@
+package code.java.basic.polymorphism;
+
+public class PolymorphismDemo {
+
+	public static void main(String[] args) {
+		Circle circle = new Circle();
+		circle.draw();
+		Shape shape = new Shape();
+		shape.draw();
+		Rectangle rectangle = new Rectangle();
+		rectangle.draw();
+	}
+
+}

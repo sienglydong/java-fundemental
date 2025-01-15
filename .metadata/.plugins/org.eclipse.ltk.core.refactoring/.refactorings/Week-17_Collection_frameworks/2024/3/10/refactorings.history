@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename local variable &apos;age&apos; in &apos;code.java.basic.collection.ArraylistDemo.main(...)&apos; to &apos;ages&apos;&#x0D;&#x0A;- Original project: &apos;Week-17_Collection_frameworks&apos;&#x0D;&#x0A;- Original element: &apos;code.java.basic.collection.ArraylistDemo.main(String[]).age&apos;&#x0D;&#x0A;- Renamed element: &apos;age&apos;&#x0D;&#x0A;- Update references to refactored element" description="Rename local variable &apos;age&apos;" id="org.eclipse.jdt.ui.rename.local.variable" input="/src&lt;code.java.basic.collection{ArraylistDemo.java[ArraylistDemo~main~\[QString;@age!147!189!166!168!QArrayList\&lt;QInteger;&gt;;!0!false" name="ages" references="true" stamp="1709789278180" version="1.0"/>
+</session>

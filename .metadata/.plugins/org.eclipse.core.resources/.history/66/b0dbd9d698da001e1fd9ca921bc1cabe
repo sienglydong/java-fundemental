@@ -1,0 +1,11 @@
+package code.java.basic.polymorphism;
+
+public abstract class Shape {
+	
+	
+	public void draw() {
+		System.out.println("Draw Shape");
+	}
+
+
+}

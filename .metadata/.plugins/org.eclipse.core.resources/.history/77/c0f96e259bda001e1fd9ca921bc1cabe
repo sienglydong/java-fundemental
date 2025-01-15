@@ -1,0 +1,13 @@
+package code.java.basic.polymorphism;
+
+public abstract class Shape {
+	
+	public abstract double getArea();
+	public abstract String getType();
+	
+	public void display() {
+		System.out.println(getType() + " , " + getArea());
+	}
+
+
+}

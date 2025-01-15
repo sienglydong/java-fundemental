@@ -1,0 +1,93 @@
+package code.java.basic;
+
+import java.util.Arrays;
+
+public class ArrayOperation {
+
+	public static void main(String[] args) {
+		
+		//ddElementLastIndex();
+		//addElementAtSpecificIndex();
+		//updateElementbyIndex();
+		//updateManyElement();
+		removeElementByIndex();
+	}
+
+	public static void addElementLastIndex() {
+		int[]a = {20,30,40,50};
+		int valueToAdd =60;
+		int[]b = new int [a.length+1];
+		for(int i=0; i<a.length; i++) 
+		{
+			b[i]=a[i];
+			
+		}
+		b[b.length-1]= valueToAdd;
+		a=b;
+		System.out.println(Arrays.toString(a));
+		
+	}
+
+
+	public static void addElementAtSpecificIndex() {
+	int[]a = {20,30,40,50};
+	int valueToAdd =60;
+	int indexToAdd = 1;
+	int []b = new int[a.length+1];
+	
+	for(int i=0; i<indexToAdd;i++) {
+		b[i]=a[i];
+		
+		
+	}
+	b[indexToAdd]=valueToAdd;
+	for(int i = indexToAdd+1; i<b.length ; i++) {
+		b[i]= a[i-1];
+		
+	}
+	a=b;
+	System.out.println(Arrays.toString(a));
+
+}
+
+	public static void updateElementbyIndex() {
+		int[]a= {20,30,40,50};
+		int valueToUpdate = 60;
+		int indexTOUpdate = 2;
+		a[indexTOUpdate]= valueToUpdate;
+		System.out.println(Arrays.toString(a));
+	}
+
+	public static void updateManyElement() {
+		int[]a = {10,20,30,60,70};
+		int valueToUpdate = 20;
+		for(int i=0; i<a.length; i++) {
+			if(a[i]>=60) {
+				a[i]+=valueToUpdate;
+				
+			}
+			
+		}
+		System.out.println(Arrays.toString(a));
+	}
+
+	public static void removeElementByIndex() {
+		
+		int[] a = {20,30,40,50,60};
+		int indexToDelete = 2;
+		int []b = new int[a.length-1];
+		for(int i=0; i<indexToDelete; i++) {
+			b[i]=a[i];
+			
+		}
+		for(int i = indexToDelete ; i<b.length; i++) {
+			b[i]=a[i+1];
+			
+		}
+		a=b;
+		
+		System.out.println(Arrays.toString(a));
+		
+		
+	}
+}

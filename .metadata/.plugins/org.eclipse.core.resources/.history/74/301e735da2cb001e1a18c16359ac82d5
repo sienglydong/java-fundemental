@@ -1,0 +1,20 @@
+package code.java.basic;
+
+public class Homework {
+	public static void main(String[] args) {
+		double u1=1;
+		double un = 7;
+		double cardinal = un/2 -u1 + 1;
+		double cardinal2;
+		if(cardinal % 2 == 0) {
+			
+			 cardinal2 = cardinal;
+		}else {
+			cardinal2 = Math.ceil(cardinal);
+		}
+		
+		double sum = cardinal2 * (un+u1)/2;		
+		System.out.print("Result:"+ sum);
+	}
+
+}

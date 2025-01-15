@@ -1,0 +1,26 @@
+package code.java.basic;
+
+import java.util.Arrays;
+
+public class ArrayOperation {
+
+	public static void main(String[] args) {
+		
+		addElementLastIndex();
+	}
+
+	public static void addElementLastIndex() {
+		int[]a = {20,30,40,50};
+		int valueToAdd =60;
+		int[]b = new int [a.length+1];
+		for(int i=0; i<a.length; i++) 
+		{
+			b[i]=a[i];
+			
+		}
+		b[b.length-1]= valueToAdd;
+		a=b;
+		System.out.println(Arrays.toString(a));
+		
+	}
+}

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;code.java.basic.inheritance.InheritanceDemo&apos; to &apos;SchoolApplication&apos;&#x0D;&#x0A;- Original project: &apos;Week-10&apos;&#x0D;&#x0A;- Original element: &apos;code.java.basic.inheritance.InheritanceDemo&apos;&#x0D;&#x0A;- Renamed element: &apos;code.java.basic.inheritance.SchoolApplication&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;InheritanceDemo&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;code.java.basic.inheritance{InheritanceDemo.java[InheritanceDemo" matchStrategy="1" name="SchoolApplication" qualified="false" references="true" similarDeclarations="false" stamp="1709397909216" textual="false" version="1.0"/>
+</session>
